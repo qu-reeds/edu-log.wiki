@@ -17,3 +17,4 @@
 - [`doc`](https://github.com/qu-reeds/doc-log/wiki/) (Documentation)
 - [`vid`](https://github.com/qu-reeds/vid-log/wiki/) (Videos)
 - [`pol`](https://github.com/qu-reeds/pol-log/wiki/) (Geopolitical data)
+- [`jl`](https://github.com/qu-reeds/jl-log/wiki/) (Julia-related)
