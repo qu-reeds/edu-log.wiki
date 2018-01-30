@@ -90,3 +90,7 @@
 - [ ] https://lukeoakdenrayner.wordpress.com/2018/01/07/the-philosophical-argument-for-using-roc-curves/
 - [ ] https://drive.google.com/file/d/1h8csVOpOaszq89XQtetpEOnVegKy03KN/view
 - [ ] https://www.kdnuggets.com/2017/12/tensorflow-short-term-stocks-prediction.html
+
+## 30
+
+- [ ] http://parrt.cs.usfca.edu/doc/matrix-calculus/index.html
