@@ -141,3 +141,4 @@
 - [ ] http://parrt.cs.usfca.edu/doc/matrix-calculus/index.html
 - [ ] https://fleuret.org/dlc/
 - [ ] https://blog.demofox.org/2018/01/30/what-the-heck-is-blue-noise/
+- [ ] http://www.numerical-tours.com/python/
