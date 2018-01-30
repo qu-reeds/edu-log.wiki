@@ -93,4 +93,5 @@
 
 ## 30
 
+- [ ] http://ttic.uchicago.edu/~shubhendu/Pages/CMSC35246.html
 - [ ] http://parrt.cs.usfca.edu/doc/matrix-calculus/index.html
