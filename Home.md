@@ -15,3 +15,4 @@
 - [`src`](https://github.com/qu-reeds/src-log/wiki/) (Source code)
 - [`doc`](https://github.com/qu-reeds/doc-log/wiki/) (Documentation)
 - [`vid`](https://github.com/qu-reeds/vid-log/wiki/) (Videos)
+- [`pol`](https://github.com/qu-reeds/pol-log/wiki/) (Geopolitical data)
