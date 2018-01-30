@@ -1,0 +1,17 @@
+`qu ⠶ reed ⠶ log ⠶ edu`
+
+# Entries
+
+## ⑱
+
+- [[18⠶Jan]]
+
+# Sibling logs
+
+- [`web`](https://github.com/qu-reeds/web-log/wiki/) (Web links)
+- [`bio`](https://github.com/qu-reeds/bio-log/wiki/) (Bioscience)
+- [`inf`](https://github.com/qu-reeds/inf-log/wiki/) (News outlets)
+- [`lus`](https://github.com/qu-reeds/lus-log/wiki/) (French language)
+- [`src`](https://github.com/qu-reeds/src-log/wiki/) (Source code)
+- [`doc`](https://github.com/qu-reeds/doc-log/wiki/) (Documentation)
+- [`vid`](https://github.com/qu-reeds/vid-log/wiki/) (Videos)
