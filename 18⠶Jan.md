@@ -142,3 +142,4 @@
 - [ ] https://fleuret.org/dlc/
 - [ ] https://blog.demofox.org/2018/01/30/what-the-heck-is-blue-noise/
 - [ ] http://www.numerical-tours.com/python/
+- [ ] https://www.kdnuggets.com/2018/01/data-structures-related-machine-learning-algorithms.html
