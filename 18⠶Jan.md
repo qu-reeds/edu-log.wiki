@@ -153,3 +153,4 @@
 - [ ] http://matthewrocklin.com/blog/work/2018/01/30/the-case-for-numba
 - [ ] https://flothesof.github.io/optimizing-python-code-numpy-cython-pythran-numba.html
 - [ ] https://fairmlclass.github.io/
+- [ ] http://courses.ischool.berkeley.edu/i290-dds/s16/
