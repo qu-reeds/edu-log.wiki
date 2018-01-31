@@ -145,3 +145,4 @@
 - [ ] https://www.kdnuggets.com/2018/01/data-structures-related-machine-learning-algorithms.html
 - [ ] http://xcelab.net/rm/statistical-rethinking/
 - [ ] https://mml-book.github.io/
+- [ ] https://towardsdatascience.com/practical-text-generation-with-tensorflow-serving-3fa5c792605e
