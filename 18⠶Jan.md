@@ -144,3 +144,4 @@
 - [ ] http://www.numerical-tours.com/python/
 - [ ] https://www.kdnuggets.com/2018/01/data-structures-related-machine-learning-algorithms.html
 - [ ] http://xcelab.net/rm/statistical-rethinking/
+- [ ] https://mml-book.github.io/
