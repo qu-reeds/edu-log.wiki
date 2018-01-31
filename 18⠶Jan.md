@@ -154,3 +154,4 @@
 - [ ] https://flothesof.github.io/optimizing-python-code-numpy-cython-pythran-numba.html
 - [ ] https://fairmlclass.github.io/
 - [ ] http://courses.ischool.berkeley.edu/i290-dds/s16/
+- [ ] http://www.wzchen.com/probability-cheatsheet/
