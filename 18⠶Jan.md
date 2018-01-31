@@ -155,3 +155,4 @@
 - [ ] https://fairmlclass.github.io/
 - [ ] http://courses.ischool.berkeley.edu/i290-dds/s16/
 - [ ] http://www.wzchen.com/probability-cheatsheet/
+- [ ] https://medium.com/agatha-codes/using-textual-analysis-to-quantify-a-cast-of-characters-4f3baecdb5c
