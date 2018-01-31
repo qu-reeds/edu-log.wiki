@@ -146,3 +146,7 @@
 - [ ] http://xcelab.net/rm/statistical-rethinking/
 - [ ] https://mml-book.github.io/
 - [ ] https://towardsdatascience.com/practical-text-generation-with-tensorflow-serving-3fa5c792605e
+
+## 31
+
+- [ ] http://geometricdeeplearning.com
