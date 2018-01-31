@@ -150,3 +150,4 @@
 ## 31
 
 - [ ] http://geometricdeeplearning.com
+- [ ] http://matthewrocklin.com/blog/work/2018/01/30/the-case-for-numba
