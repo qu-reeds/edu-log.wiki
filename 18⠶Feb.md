@@ -7,3 +7,4 @@
 ## 2
 
 - [ ] https://blog.acolyer.org/2018/02/02/polynomial-time-algorithms-for-prime-factorization-and-discrete-logarithms-on-a-quantum-computer/
+- [ ] https://www.quora.com/Which-would-likely-perform-better-for-named-entity-recognition-a-bidirectional-LSTM-or-a-conditional-random-fields-classifier/answer/Leonid-Boytsov?share=af299272
