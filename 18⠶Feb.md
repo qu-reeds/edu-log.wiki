@@ -14,6 +14,7 @@
 
 ## 3
 
+- [ ] http://il.pycon.org/2016/static/sessions/tamir-lousky.pdf
 - [ ] https://www.ibm.com/developerworks/library/ba-optimR-john-nash/
 - [ ] https://www.jstatsoft.org/article/view/v060i02
 - [ ] https://stackoverflow.com/questions/7047656/why-my-code-not-correctly-split-every-page-in-a-scanned-pdf
