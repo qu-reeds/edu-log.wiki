@@ -11,3 +11,9 @@
 - [ ] https://www.datasciencecentral.com/profiles/blogs/conditional-random-fields-crf-short-survey
 - [ ] https://dbader.org/blog/cool-new-features-in-python-3-6
 - [ ] https://nlp.stanford.edu/IR-book/pdf/irbookonlinereading.pdf
+
+## 3
+
+- [ ] https://www.ibm.com/developerworks/library/ba-optimR-john-nash/
+- [ ] https://www.jstatsoft.org/article/view/v060i02
+- [ ] https://stackoverflow.com/questions/7047656/why-my-code-not-correctly-split-every-page-in-a-scanned-pdf
