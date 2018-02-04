@@ -18,3 +18,7 @@
 - [ ] https://www.ibm.com/developerworks/library/ba-optimR-john-nash/
 - [ ] https://www.jstatsoft.org/article/view/v060i02
 - [ ] https://stackoverflow.com/questions/7047656/why-my-code-not-correctly-split-every-page-in-a-scanned-pdf
+
+## 4
+
+- [ ] http://ajcr.net/Basic-guide-to-einsum/
