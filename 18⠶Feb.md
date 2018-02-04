@@ -23,3 +23,4 @@
 
 - [ ] http://ajcr.net/Basic-guide-to-einsum/
 - [ ] https://eng.uber.com/omphalos/
+- [ ] https://tensorflow.rstudio.com/keras/
