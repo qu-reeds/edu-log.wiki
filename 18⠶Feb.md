@@ -22,3 +22,4 @@
 ## 4
 
 - [ ] http://ajcr.net/Basic-guide-to-einsum/
+- [ ] https://eng.uber.com/omphalos/
