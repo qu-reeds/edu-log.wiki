@@ -28,3 +28,4 @@
 ## 5
 
 - [ ] https://brohrer.github.io/how_to_interview.html
+- [ ] https://erkaman.github.io/posts/poisson_blending.html
