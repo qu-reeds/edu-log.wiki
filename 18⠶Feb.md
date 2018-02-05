@@ -24,3 +24,4 @@
 - [ ] http://ajcr.net/Basic-guide-to-einsum/
 - [ ] https://eng.uber.com/omphalos/
 - [ ] https://www.kaggle.com/mrisdal/safely-analyzing-github-projects-popular-licenses
+- [ ] https://brohrer.github.io/how_to_interview.html
