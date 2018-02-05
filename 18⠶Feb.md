@@ -30,3 +30,4 @@
 - [ ] https://medium.com/@nokkk/jupyter-notebook-tricks-for-data-science-that-enhance-your-efficiency-95f98d3adee4
 - [ ] https://brohrer.github.io/how_to_interview.html
 - [ ] https://erkaman.github.io/posts/poisson_blending.html
+- [ ] https://blog.demofox.org/2016/12/22/incremental-least-squares-curve-fitting
