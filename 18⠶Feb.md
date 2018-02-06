@@ -37,3 +37,4 @@
 
 - [ ] https://www.tidyverse.org/articles/2017/12/workflow-vs-script/
 - [ ] http://pbpython.com/pathlib-intro.html
+- [ ] https://medium.com/open-machine-learning-course/open-machine-learning-course-topic-1-exploratory-data-analysis-with-pandas-de57880f1a68
