@@ -32,3 +32,7 @@
 - [ ] https://erkaman.github.io/posts/poisson_blending.html
 - [ ] https://blog.demofox.org/2016/12/22/incremental-least-squares-curve-fitting
 - [ ] https://dhanus.github.io/blog/learn-machine-learning/
+
+## 6
+
+- [ ] https://www.tidyverse.org/articles/2017/12/workflow-vs-script/
