@@ -42,3 +42,8 @@
 ## 7
 
 - [ ] https://blog.rstudio.com/2018/02/06/tensorflow-for-r/
+
+## 8
+
+- [ ] https://hackernoon.com/pytorch-basics-9c1c627cd0d2
+- [ ] http://nicolas.kruchten.com/content/2018/02/seriation/
