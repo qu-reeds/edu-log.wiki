@@ -50,3 +50,4 @@
 - [ ] https://towardsdatascience.com/memory-attention-sequences-37456d271992
 - [ ] https://students.washington.edu/adelak/2017/04/?p=350
 - [ ] https://students.washington.edu/adelak/2017/04/?p=344
+- [ ] https://www.kdnuggets.com/2018/02/fast-ai-lesson-1-google-colab-free-gpu.html
