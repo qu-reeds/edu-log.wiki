@@ -48,3 +48,4 @@
 - [ ] https://hackernoon.com/pytorch-basics-9c1c627cd0d2
 - [ ] http://nicolas.kruchten.com/content/2018/02/seriation/
 - [ ] https://towardsdatascience.com/memory-attention-sequences-37456d271992
+- [ ] https://students.washington.edu/adelak/2017/04/?p=350
