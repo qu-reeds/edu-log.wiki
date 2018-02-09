@@ -51,3 +51,7 @@
 - [ ] https://students.washington.edu/adelak/2017/04/?p=350
 - [ ] https://students.washington.edu/adelak/2017/04/?p=344
 - [ ] https://www.kdnuggets.com/2018/02/fast-ai-lesson-1-google-colab-free-gpu.html
+
+## 9
+
+- [ ] http://www.bnosac.be/index.php/blog/75-a-comparison-between-spacy-and-udpipe-for-natural-language-processing-for-r-users
