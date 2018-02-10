@@ -64,3 +64,4 @@
 - [ ] https://aws.amazon.com/blogs/machine-learning/model-server-for-apache-mxnet-introduces-onnx-support-and-amazon-cloudwatch-integration/
 - [ ] https://adamspannbauer.github.io/2018/02/09/proposals-diamonds-xgboost-lime/
 - [ ] http://mc-stan.org/users/documentation/case-studies/lotka-volterra-predator-prey.html
+- [ ] https://blog.signifai.io/not-your-fathers-python-amazing-powerful-frameworks/
