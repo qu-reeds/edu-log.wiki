@@ -57,3 +57,8 @@
 - [ ] http://www.bnosac.be/index.php/blog/75-a-comparison-between-spacy-and-udpipe-for-natural-language-processing-for-r-users
 - [ ] https://www.kdnuggets.com/2018/02/introduction-python-ensembles.html
 - [ ] http://www.posteriorscience.net/?p=206
+
+## 10
+
+- [ ] https://www.analyticsvidhya.com/blog/2017/09/understaing-support-vector-machine-example-code/
+- [ ] https://aws.amazon.com/blogs/machine-learning/model-server-for-apache-mxnet-introduces-onnx-support-and-amazon-cloudwatch-integration/
