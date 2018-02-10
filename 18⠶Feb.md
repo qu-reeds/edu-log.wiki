@@ -65,3 +65,4 @@
 - [ ] https://adamspannbauer.github.io/2018/02/09/proposals-diamonds-xgboost-lime/
 - [ ] http://mc-stan.org/users/documentation/case-studies/lotka-volterra-predator-prey.html
 - [ ] https://blog.signifai.io/not-your-fathers-python-amazing-powerful-frameworks/
+- [ ] https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d
