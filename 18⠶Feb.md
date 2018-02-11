@@ -66,3 +66,4 @@
 - [ ] http://mc-stan.org/users/documentation/case-studies/lotka-volterra-predator-prey.html
 - [ ] https://blog.signifai.io/not-your-fathers-python-amazing-powerful-frameworks/
 - [ ] https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d
+- [ ] https://fronkonstin.com/2017/11/07/drawing-10-million-points-with-ggplot-clifford-attractors/
