@@ -67,3 +67,7 @@
 - [ ] https://blog.signifai.io/not-your-fathers-python-amazing-powerful-frameworks/
 - [ ] https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d
 - [ ] https://fronkonstin.com/2017/11/07/drawing-10-million-points-with-ggplot-clifford-attractors/
+
+## 11
+
+- [ ] https://spin.atomicobject.com/2015/05/26/mean-shift-clustering/
