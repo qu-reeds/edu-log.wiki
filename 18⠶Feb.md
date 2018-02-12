@@ -72,3 +72,7 @@
 
 - [ ] https://spin.atomicobject.com/2015/05/26/mean-shift-clustering/
 - [ ] https://codegolf.stackexchange.com/questions/36374/redraw-an-image-with-just-one-closed-curve
+
+## 12
+
+- [ ] https://medium.com/actualize-network/modern-css-explained-for-dinosaurs-5226febe3525
