@@ -77,3 +77,4 @@
 
 - [ ] https://medium.com/actualize-network/modern-css-explained-for-dinosaurs-5226febe3525
 - [ ] https://plato.stanford.edu/entries/simulations-science/
+- [ ] http://www.dataminingapps.com/2018/02/is-it-really-necessary-to-split-a-data-set-into-training-and-validation-when-building-a-random-forest-model-since-each-tree-built-uses-a-random-sample-with-replacem/
