@@ -84,3 +84,4 @@
 ## 13
 
 - [ ] http://categitau.com/feature-engineering-on-text-data-using-r/
+- [ ] https://medium.com/worldremit/machine-learning-a-starter-kit-883aa1bba0ab
