@@ -86,4 +86,8 @@
 - [ ] http://categitau.com/feature-engineering-on-text-data-using-r/
 - [ ] https://medium.com/worldremit/machine-learning-a-starter-kit-883aa1bba0ab
 - [ ] https://blog.grandstack.io/getting-started-with-neo4j-and-graphql-7f631c6d180c
+
+## 14
+
 - [ ] https://adamspannbauer.github.io/2018/02/14/image-classification-r-and-python/
+- [ ] http://willwolf.io/2018/02/03/practical-guide-open-source-ml-masters/
