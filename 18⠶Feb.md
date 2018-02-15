@@ -91,3 +91,7 @@
 
 - [ ] https://adamspannbauer.github.io/2018/02/14/image-classification-r-and-python/
 - [ ] http://willwolf.io/2018/02/03/practical-guide-open-source-ml-masters/
+
+## 15
+
+- [ ] https://www.kdnuggets.com/2018/02/essential-google-colaboratory-tips-tricks.html
