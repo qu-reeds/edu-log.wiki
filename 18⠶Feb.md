@@ -95,3 +95,4 @@
 ## 15
 
 - [ ] https://www.kdnuggets.com/2018/02/essential-google-colaboratory-tips-tricks.html
+- [ ] https://www.kdnuggets.com/2018/02/neural-network-ai-simple-genius.html
