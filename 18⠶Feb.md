@@ -96,3 +96,7 @@
 
 - [ ] https://www.kdnuggets.com/2018/02/essential-google-colaboratory-tips-tricks.html
 - [ ] https://www.kdnuggets.com/2018/02/neural-network-ai-simple-genius.html
+
+## 16
+
+- [x] http://allendowney.blogspot.co.uk/2018/02/learning-to-program-is-getting-harder.html
