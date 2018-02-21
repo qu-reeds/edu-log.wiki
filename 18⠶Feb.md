@@ -96,7 +96,7 @@
 
 - [ ] https://www.kdnuggets.com/2018/02/essential-google-colaboratory-tips-tricks.html
 - [ ] https://www.kdnuggets.com/2018/02/neural-network-ai-simple-genius.html
-- [ ] https://www.analyticsvidhya.com/blog/2017/04/natural-language-processing-made-easy-using-spacy-​in-python/
+- [ ] https://www.analyticsvidhya.com/blog/2017/04/natural-language-processing-made-easy-using-spacy-%E2%80%8Bin-python/
 
 ## 16
 
