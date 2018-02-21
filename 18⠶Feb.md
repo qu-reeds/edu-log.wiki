@@ -100,3 +100,7 @@
 ## 19
 
 - [x] http://allendowney.blogspot.co.uk/2018/02/learning-to-program-is-getting-harder.html
+
+## 21
+
+- [ ] https://www.kdnuggets.com/2018/02/google-colab-free-gpu-tutorial-tensorflow-keras-pytorch.html
